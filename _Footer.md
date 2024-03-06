@@ -27,3 +27,21 @@ low = 0
         
     return -1
 ```
+1. Inisialisasi Variabel:
+- low = 0: Indeks bawah dari rentang pencarian.
+- high = len(angka) - 1: Indeks atas dari rentang pencarian, dihitung dari panjang array angka dikurangi 1.
+- mid = 0: Digunakan untuk menyimpan indeks tengah saat ini.
+
+2. Pencarian dengan Loop While:
+- Selama low kurang dari atau sama dengan high, program akan terus menjalankan pencarian.
+
+3. Hitung Indeks Tengah Baru:
+- Setiap iterasi, indeks tengah (mid) dihitung sebagai rata-rata dari low dan high.
+
+4. Perbandingan dengan Nilai yang Dicari:
+- Jika nilai pada indeks tengah (angka[mid]) kurang dari nilai yang dicari (cari), berarti elemen yang dicari berada di bagian kanan. Oleh karena itu, low diperbarui menjadi mid + 1.
+- Jika nilai pada indeks tengah (angka[mid]) lebih besar dari nilai yang dicari (cari), berarti elemen yang dicari berada di bagian kiri. Oleh karena itu, high diperbarui menjadi mid - 1.
+- Jika kedua kondisi di atas tidak terpenuhi, berarti nilai yang dicari ditemukan pada indeks tengah (mid), dan fungsi mengembalikan nilai mid.
+
+5. Pengecualian:
+- Jika loop selesai dan tidak menemukan nilai yang dicari, fungsi mengembalikan nilai -1, menandakan bahwa nilai yang dicari tidak ada dalam array.
