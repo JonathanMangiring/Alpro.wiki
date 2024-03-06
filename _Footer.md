@@ -1,6 +1,6 @@
 Algoritma merupakan sekumpulan instruksi untuk menyelesaikan suatu tugas/task.
 
-**Binary search (pencarian biner):**
+# **Binary search (pencarian biner):**
 Binary search merupakan salah satu algoritma pencarian yang digunakan untuk mencari nilai tertentu dalam sebuah himpunan data terurut secara efisien, bisa diibaratkan seperti mencari buku di perpustakaan yang sudah disusun rapi berdasarkan urutan judul buku. Bayangkan buku diatur berdasarkan judul. Mulai dari tengah, bandingkan dengan buku target. Jika lebih kecil, fokus ke kiri; jika lebih besar, ke kanan. Terus ulang prosesnya hingga temukan buku atau menyadari tidak ada. Efisien karena setiap langkah mengurangi opsi setengahnya, seperti mencari jarum di tumpukan jerami secara terstruktur.
 
 Performa dari binary search jika ada 100 angka maka memerlukan setidaknya 7 langkah untuk skenario paling buruk atau sial dalam menemukan suatu angka. karena selalu mengeliminasi setengah dari jumlah angka. 
