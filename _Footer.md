@@ -1,16 +1,16 @@
 Algoritma merupakan sekumpulan instruksi untuk menyelesaikan suatu tugas/task.
 
-Binary search (pencarian biner):
+**Binary search (pencarian biner):**
 Binary search merupakan salah satu algoritma pencarian yang digunakan untuk mencari nilai tertentu dalam sebuah himpunan data terurut secara efisien, bisa diibaratkan seperti mencari buku di perpustakaan yang sudah disusun rapi berdasarkan urutan judul buku. Bayangkan buku diatur berdasarkan judul. Mulai dari tengah, bandingkan dengan buku target. Jika lebih kecil, fokus ke kiri; jika lebih besar, ke kanan. Terus ulang prosesnya hingga temukan buku atau menyadari tidak ada. Efisien karena setiap langkah mengurangi opsi setengahnya, seperti mencari jarum di tumpukan jerami secara terstruktur.
 
 Performa dari binary search jika ada 100 angka maka memerlukan setidaknya 7 langkah untuk skenario paling buruk atau sial dalam menemukan suatu angka. karena selalu mengeliminasi setengah dari jumlah angka. 
 
 Note : binary search dapat digunakan jika list kita sudah terurut.
 
-logaritma : 
+**logaritma : **
 logaritma pemrograman merujuk pada kompleksitas waktu algoritma tersebut. Binary search memiliki kompleksitas waktu O(log n), di mana 'n' adalah jumlah elemen dalam himpunan data yang diurutkan. jika kita memiliki himpunan data dengan 8 elemen, binary search membutuhkan maksimal 3 langkah (log2(8) = 3).
 
-Binary search dalam python : 
+_**Binary search dalam python : **_
 ```python
 low = 0
     high = len(angka) - 1
@@ -27,21 +27,21 @@ low = 0
         
     return -1
 ```
-1. Inisialisasi Variabel:
+**1. Inisialisasi Variabel:**
 - low = 0: Indeks bawah dari rentang pencarian.
 - high = len(angka) - 1: Indeks atas dari rentang pencarian, dihitung dari panjang array angka dikurangi 1.
 - mid = 0: Digunakan untuk menyimpan indeks tengah saat ini.
 
-2. Pencarian dengan Loop While:
+**2. Pencarian dengan Loop While:**
 - Selama low kurang dari atau sama dengan high, program akan terus menjalankan pencarian.
 
-3. Hitung Indeks Tengah Baru:
+**3. Hitung Indeks Tengah Baru:**
 - Setiap iterasi, indeks tengah (mid) dihitung sebagai rata-rata dari low dan high.
 
-4. Perbandingan dengan Nilai yang Dicari:
+**4. Perbandingan dengan Nilai yang Dicari:**
 - Jika nilai pada indeks tengah (angka[mid]) kurang dari nilai yang dicari (cari), berarti elemen yang dicari berada di bagian kanan. Oleh karena itu, low diperbarui menjadi mid + 1.
 - Jika nilai pada indeks tengah (angka[mid]) lebih besar dari nilai yang dicari (cari), berarti elemen yang dicari berada di bagian kiri. Oleh karena itu, high diperbarui menjadi mid - 1.
 - Jika kedua kondisi di atas tidak terpenuhi, berarti nilai yang dicari ditemukan pada indeks tengah (mid), dan fungsi mengembalikan nilai mid.
 
-5. Pengecualian:
+**5. Pengecualian:**
 - Jika loop selesai dan tidak menemukan nilai yang dicari, fungsi mengembalikan nilai -1, menandakan bahwa nilai yang dicari tidak ada dalam array.
