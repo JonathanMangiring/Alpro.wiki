@@ -11,6 +11,9 @@ Note : binary search dapat digunakan jika list kita sudah terurut.
 logaritma pemrograman merujuk pada kompleksitas waktu algoritma tersebut. Binary search memiliki kompleksitas waktu O(log n), di mana 'n' adalah jumlah elemen dalam himpunan data yang diurutkan. jika kita memiliki himpunan data dengan 8 elemen, binary search membutuhkan maksimal 3 langkah (log2(8) = 3).
 
 _**Binary search dalam python : **_
+
+***
+
 ```python
 low = 0
     high = len(angka) - 1
@@ -27,6 +30,9 @@ low = 0
         
     return -1
 ```
+
+***
+
 **1. Inisialisasi Variabel:**
 - low = 0: Indeks bawah dari rentang pencarian.
 - high = len(angka) - 1: Indeks atas dari rentang pencarian, dihitung dari panjang array angka dikurangi 1.
