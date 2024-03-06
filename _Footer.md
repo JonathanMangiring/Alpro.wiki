@@ -51,3 +51,18 @@ low = 0
 
 **5. Pengecualian:**
 - Jika loop selesai dan tidak menemukan nilai yang dicari, fungsi mengembalikan nilai -1, menandakan bahwa nilai yang dicari tidak ada dalam array.
+
+# Big o notation
+notasi matematis/khusus yang digunakan dalam ilmu komputer untuk menggambarkan performa atau seberapa cepat suatu algoritma
+Big O notation menggunakan simbol "O" diikuti oleh fungsi matematis yang merepresentasikan pertumbuhan algoritma. 
+Contohnya, O(1) untuk kompleksitas waktu konstan, O(n) untuk kompleksitas waktu linear, dan O(log n) untuk kompleksitas waktu logaritmik.
+
+Mengidentifikasi Tingkat Efisiensi Algoritma: Dengan Big O notation, kita dapat 
+
+waktu berjalan algoritma tumbuh pada tingkat yang berbeda
+Ketika kita membandingkan algoritma pencarian sederhana (simple search) dengan algoritma pencarian biner (binary search), kita dapat melihat perbedaan besar dalam laju pertumbuhan waktu (running time).
+
+Perbandingan:
+- Jika kita memiliki himpunan data yang sudah diurutkan, binary search memiliki laju pertumbuhan waktu yang jauh lebih baik (O(log n)) dibandingkan dengan simple search (O(n)).
+- Simple search efektif pada himpunan data yang tidak diurutkan, tetapi waktu eksekusinya dapat tumbuh secara linier seiring pertambahan elemen.
+- Binary search cocok untuk himpunan data besar karena waktu eksekusinya tumbuh secara logaritmik, yang membuatnya jauh lebih cepat daripada simple search dalam banyak kasus. Namun, penting untuk diingat bahwa persyaratan himpunan data yang sudah diurutkan merupakan batasan utama untuk penggunaan binary search.
