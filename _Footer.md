@@ -29,6 +29,16 @@ low = 0
             return mid
         
     return -1
+
+angka = [0,1,2,3]
+cari = int(input())
+
+result = binary_search(angka,cari)
+
+if result != -1:
+    print(f"angka {cari} ketemu di index {result}")
+else :
+    print(f"Angka {cari} tidak ketemu")
 ```
 
 ***
