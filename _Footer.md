@@ -68,7 +68,7 @@ Big O notation menggunakan simbol "O" diikuti oleh fungsi matematis yang merepre
 Contohnya, O(1) untuk kompleksitas waktu konstan, O(n) untuk kompleksitas waktu linear, dan O(log n) untuk kompleksitas waktu logaritmik.
 
 Mengidentifikasi Tingkat Efisiensi Algoritma: Dengan Big O notation, kita dapat 
-
+# Running time
 waktu berjalan algoritma tumbuh pada tingkat yang berbeda
 Ketika kita membandingkan algoritma pencarian sederhana (simple search) dengan algoritma pencarian biner (binary search), kita dapat melihat perbedaan besar dalam laju pertumbuhan waktu (running time).
 
